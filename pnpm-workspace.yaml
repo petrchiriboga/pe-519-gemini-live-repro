@@ -1,0 +1,15 @@
+allowBuilds:
+  '@google/genai': set this to true or false
+  esbuild: set this to true or false
+  protobufjs: set this to true or false
+# Self-contained repro harness — opt out of the parent repo's policies.
+# This folder uses `--ignore-workspace`, so it does NOT inherit the Mastra
+# monorepo's pnpm-workspace.yaml. We re-declare the minimum needed to install
+# the just-published @mastra/voice-google-gemini-live@0.12.3.
+
+# Parent repo enforces minimumReleaseAge=24h, which blocks @mastra/voice-
+# google-gemini-live@0.12.3 (published <24h ago). Disable for this harness.
+minimumReleaseAge: 0
+minimumReleaseAgeExclude:
+  - '@mastra/schema-compat@1.2.13'
+  - '@mastra/voice-google-gemini-live@0.12.3'
