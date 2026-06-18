@@ -59,12 +59,18 @@ provider source linked above.
 
 ### Link to Minimal Reproducible Example
 
-<!-- Replace this with the public link to the gist/repo containing the
-     contents of `.scratch/pe-519-upstream-bug/` once it has been pushed.
-     The folder contains: repro.ts, package.json, tsconfig.json,
-     pnpm-workspace.yaml, .npmrc, README.md. -->
+https://github.com/petrchiriboga/pe-519-gemini-live-repro
 
-`TODO: paste public link to gist/repo with repro.ts and harness files.`
+The repo contains `repro.ts` plus an isolated install harness
+(`package.json`, `pnpm-workspace.yaml`, `tsconfig.json`) and a
+`README.md` with run instructions. Clone and run:
+
+```bash
+git clone https://github.com/petrchiriboga/pe-519-gemini-live-repro
+cd pe-519-gemini-live-repro
+pnpm install --ignore-workspace
+GOOGLE_API_KEY='your-key' ./node_modules/.bin/tsx repro.ts
+```
 
 ### Expected Behavior
 
